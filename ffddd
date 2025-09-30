@@ -1,0 +1,88 @@
+import React from 'react';
+import { Circle } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+
+export default function DiscordInvite() {
+  const handleJoin = () => {
+    window.location.href = 'https://www.roblox.com/share?code=d5a6ed2db88764498192452b20a7659f&type=Server';
+  };
+
+  return (
+    <div className="min-h-screen bg-[#36393f] flex items-center justify-center p-4">
+      <div className="w-full max-w-[480px]">
+        {/* Discord Logo + Text */}
+        <div className="flex items-center justify-center gap-3 mb-8 text-white">
+          <svg width="124" height="34" viewBox="0 0 124 34" className="fill-current">
+            <path d="M26.0015 6.9529C24.0021 6.03845 21.8787 5.37198 19.6623 5C19.3833 5.48048 19.0733 6.13144 18.8563 6.64292C16.4989 6.30193 14.1585 6.30193 11.8336 6.64292C11.6166 6.13144 11.2911 5.48048 11.0276 5C8.79575 5.37198 6.67235 6.03845 4.6869 6.9529C0.672601 12.8736 -0.41235 18.6548 0.130124 24.3585C2.79599 26.2959 5.36889 27.4739 7.89682 28.2489C8.51679 27.4119 9.07477 26.5129 9.55525 25.5675C8.64079 25.2265 7.77283 24.808 6.93587 24.312C7.15286 24.1571 7.36986 23.9866 7.57135 23.8161C12.6241 26.1255 18.0969 26.1255 23.0876 23.8161C23.3046 23.9866 23.5061 24.1571 23.7231 24.312C22.8861 24.808 22.0182 25.2265 21.1037 25.5675C21.5842 26.5129 22.1422 27.4119 22.7621 28.2489C25.2885 27.4739 27.8769 26.2959 30.5288 24.3585C31.1952 17.7559 29.4733 12.0212 26.0015 6.9529ZM10.2527 20.8402C8.73376 20.8402 7.49382 19.4608 7.49382 17.7714C7.49382 16.082 8.70276 14.7025 10.2527 14.7025C11.7871 14.7025 13.0425 16.082 13.0115 17.7714C13.0115 19.4608 11.7871 20.8402 10.2527 20.8402ZM20.4373 20.8402C18.9183 20.8402 17.6768 19.4608 17.6768 17.7714C17.6768 16.082 18.8873 14.7025 20.4373 14.7025C21.9717 14.7025 23.2271 16.082 23.1961 17.7714C23.1961 19.4608 21.9872 20.8402 20.4373 20.8402Z" />
+          </svg>
+          <span className="text-2xl font-bold">Discord</span>
+        </div>
+
+        {/* Invite Card */}
+        <div className="bg-[#2f3136] rounded-lg overflow-hidden shadow-2xl">
+          {/* Banner */}
+          <div className="h-24 bg-gradient-to-r from-[#5865F2] via-[#7289DA] to-[#5865F2] relative">
+            <div className="absolute inset-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1614732414444-096e5f1122d5?w=800')] bg-cover bg-center"></div>
+          </div>
+
+          <div className="p-6 -mt-10">
+            {/* Server Icon */}
+            <div className="relative mb-4">
+              <div className="w-20 h-20 bg-[#5865F2] rounded-2xl flex items-center justify-center text-white text-3xl font-bold shadow-xl border-4 border-[#2f3136]">
+                D
+              </div>
+              <div className="absolute -bottom-1 -right-1 w-7 h-7 bg-[#3ba55d] rounded-full border-4 border-[#2f3136] flex items-center justify-center">
+                <div className="w-2 h-2 bg-white rounded-full"></div>
+              </div>
+            </div>
+
+            {/* Server Name */}
+            <h1 className="text-white text-2xl font-bold mb-1 tracking-tight">
+              Discord
+            </h1>
+
+            {/* Stats */}
+            <div className="flex items-center gap-4 mb-6 text-sm">
+              <div className="flex items-center gap-1.5 text-[#b9bbbe]">
+                <Circle className="w-2 h-2 fill-[#3ba55d] text-[#3ba55d]" />
+                <span className="font-semibold text-white">12,483</span>
+                <span>Online</span>
+              </div>
+              <div className="flex items-center gap-1.5 text-[#b9bbbe]">
+                <Circle className="w-2 h-2 fill-[#747f8d] text-[#747f8d]" />
+                <span className="font-semibold text-white">52,341</span>
+                <span>Mitglieder</span>
+              </div>
+            </div>
+
+            {/* Verified Badge */}
+            <div className="flex items-center gap-2 mb-6 bg-[#2b2d31] px-3 py-2 rounded-md w-fit">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M8 0L10.5528 2.55279L14 3.27639L11.8 6.15L12.9056 9.5L8 8L3.09441 9.5L4.2 6.15L2 3.27639L5.44721 2.55279L8 0Z" fill="#5865F2"/>
+              </svg>
+              <span className="text-[#b9bbbe] text-xs font-semibold">VERIFIZIERT</span>
+            </div>
+
+            {/* Join Button */}
+            <Button
+              onClick={handleJoin}
+              className="w-full bg-[#5865F2] hover:bg-[#4752C4] text-white font-medium py-3 rounded-md transition-all duration-200 shadow-lg hover:shadow-xl transform hover:scale-[1.02] active:scale-[0.98]"
+            >
+              Server beitreten
+            </Button>
+
+            {/* Footer */}
+            <p className="text-[#96989d] text-xs text-center mt-4">
+              1.200.000+ Nutzer nutzen Discord Invites
+            </p>
+          </div>
+        </div>
+
+        {/* Copyright */}
+        <p className="text-center text-[#72767d] text-xs mt-6">
+          © 2024 Discord Inc. Alle Rechte vorbehalten.
+        </p>
+      </div>
+    </div>
+  );
+}
